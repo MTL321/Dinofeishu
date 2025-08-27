@@ -1,0 +1,17 @@
+{
+  "name": "表格快捷键插件",
+  "description": "为多维表格添加插入行和子记录的快捷键",
+  "version": "1.0.0",
+  "api_version": "1.0.0",
+  "main": "index.js",
+  "permissions": [
+    "bitable:app",
+    "bitable:record:read",
+    "bitable:record:write"
+  ],
+  "icon": "icon.png",
+  "label": {
+    "zh_cn": "表格快捷键",
+    "en_us": "Table Shortcuts"
+  }
+}
